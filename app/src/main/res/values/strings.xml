@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">FormularioRegistro</string>
+    <string name="titulo_formulario">Formulario de Registro</string>
+
+    <string-array name="paises_array">
+        <item>Seleccionar país</item>
+        <item>España</item>
+        <item>México</item>
+        <item>Argentina</item>
+        <item>Colombia</item>
+        <item>Chile</item>
+        <item>Perú</item>
+    </string-array>
+</resources>
